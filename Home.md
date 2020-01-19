@@ -1,2 +1,3 @@
 # wiki de Quantum
-## librerías
+## referencia de librerías
+[IR360](https://github.com/juanCoder64/quantum/wiki/IR360)
